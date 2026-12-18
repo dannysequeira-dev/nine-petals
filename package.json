@@ -1,0 +1,15 @@
+{
+  "name": "nine-petals",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nine ways to express care through code.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/runtime.test.cjs",
+    "test:browser": "node --test tests/browser.test.cjs",
+    "check": "node tools/check.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

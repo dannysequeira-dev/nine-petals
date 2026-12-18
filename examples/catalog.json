@@ -1,0 +1,118 @@
+[
+  {
+    "experience": "greeting",
+    "recipient": "",
+    "sender": "",
+    "title": "I’m lucky to know you.",
+    "message": "Some people make an ordinary day feel extraordinary. Thank you for being one of them.",
+    "detail": "",
+    "items": [],
+    "flower": "sunflower",
+    "image": ""
+  },
+  {
+    "experience": "letter",
+    "recipient": "",
+    "sender": "",
+    "title": "A letter for you",
+    "message": "There are things I can write more easily than I can say. So I made this little corner of the internet for you. I hope it brings you a smile.",
+    "detail": "",
+    "items": [],
+    "flower": "sunflower",
+    "image": ""
+  },
+  {
+    "experience": "flowers",
+    "recipient": "",
+    "sender": "",
+    "title": "A flower for you",
+    "message": "Something beautiful for someone who deserves beautiful things.",
+    "detail": "",
+    "items": [],
+    "flower": "sunflower",
+    "image": ""
+  },
+  {
+    "experience": "terminal",
+    "recipient": "",
+    "sender": "",
+    "title": "A message, from my world to yours.",
+    "message": "Hello! I thought I would share a little piece of my world with you. It is a pleasure to know you.",
+    "detail": "",
+    "items": [],
+    "flower": "sunflower",
+    "image": ""
+  },
+  {
+    "experience": "stars",
+    "recipient": "",
+    "sender": "",
+    "title": "Somewhere among the stars",
+    "message": "Every little light is a reason to be grateful.",
+    "detail": "",
+    "items": [
+      "Your kindness",
+      "Your courage",
+      "Your laughter",
+      "Your warmth",
+      "The little things you do",
+      "The way you make people feel seen"
+    ],
+    "flower": "sunflower",
+    "image": ""
+  },
+  {
+    "experience": "coffee",
+    "recipient": "",
+    "sender": "",
+    "title": "Coffee with you?",
+    "message": "Would you like to share a coffee sometime? No pressure — just a little time to talk.",
+    "detail": "Whenever it feels right",
+    "items": [],
+    "flower": "sunflower",
+    "image": ""
+  },
+  {
+    "experience": "memory",
+    "recipient": "",
+    "sender": "",
+    "title": "A moment to keep",
+    "message": "Some little moments stay with us for a long time.",
+    "detail": "A day worth remembering",
+    "items": [],
+    "flower": "sunflower",
+    "image": ""
+  },
+  {
+    "experience": "light",
+    "recipient": "",
+    "sender": "",
+    "title": "A little light for today",
+    "message": "May you find peace in the middle of everything, and remember that you are loved.",
+    "detail": "Let all that you do be done in love. — 1 Corinthians 16:14",
+    "items": [],
+    "flower": "sunflower",
+    "image": ""
+  },
+  {
+    "experience": "reasons",
+    "recipient": "",
+    "sender": "",
+    "title": "Nine little things",
+    "message": "Thank you for being you.",
+    "detail": "",
+    "items": [
+      "Your kindness",
+      "Your smile",
+      "Your patience",
+      "Your honesty",
+      "Your strength",
+      "Your curiosity",
+      "Your generosity",
+      "Your sense of humor",
+      "The joy you bring"
+    ],
+    "flower": "sunflower",
+    "image": ""
+  }
+]
