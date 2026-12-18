@@ -151,9 +151,13 @@ npm run test:browser
 
 If using a system Chromium executable, set `NINE_PETALS_CHROMIUM` to its absolute path. The CI workflow is prepared to validate the Node, Python and native Rust checks on Windows, macOS and Linux, and run Chromium integration tests on Linux.
 
-### Current development status
+### Release status
 
-This is an initial repository-ready foundation, not a released stable version. The nine Python terminal experiences, the optional TypeScript visual studio, and a Rust CLI source implementation are included. Windows validation passed all 23 tests. Linux Node/Python checks also passed. Full Linux and macOS validation remains pending. See `VALIDATION.md`.
+Nine Petals v1.0.0 provides nine terminal-first experiences,
+an independent native Rust CLI, and an optional offline web studio.
+
+The project has passed its initial cross-platform CI on Windows,
+macOS, and Linux. See VALIDATION.md for the verification details.
 
 ## Privacy and care
 
@@ -165,7 +169,8 @@ Nine petals recall the qualities of the fruit of the Spirit (Galatians 5:22–23
 
 ## Contributing and licensing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Source code is proposed under the [MIT license](LICENSE). The included brand artwork was created for Nine Petals; preserve its approved identity.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Source code is licensed under the [MIT license](LICENSE). The included brand artwork was created for Nine Petals; preserve its approved identity.
 
 Designed with love, guided by faith, and written in code.
+
 
